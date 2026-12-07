@@ -1,138 +1,82 @@
-# Hi, I'm Vivin Anitha Thambidurai👋
 
-Python Backend Engineer | APIs • Databases • System Design  
-Open-Source Enthusiast | Research-Driven Developer  
-MSc Advanced Computer Science, University of Sheffield
+# Hi, I'm Vivin Anitha Thambidurai 👋
 
-I build backend systems in Python with a focus on **API design, database-driven applications and scalable system architecture**. My work focuses on writing reliable services that handle real-world data, edge cases and failure scenarios gracefully.
+**Software Engineering | Applied AI | Research | Automation**
 
-I am currently developing production-style backend projects while deepening my knowledge in **data structures, debugging, system design and distributed systems**.
-
----
+IT Application Development Analyst at Aberdeenshire Council  
+MSc Advanced Computer Science (Distinction), University of Sheffield  
+NASA Open Science Data Repository (OSDR) Volunteer  
+Open-Source Contributor
 
 ## About Me
 
-- MSc Advanced Computer Science – University of Sheffield
-- Backend-focused software engineer
-- Interested in distributed systems and backend architecture
-- Contributor to backend systems involving FastAPI and SQL databases
-- Passionate about clean architecture and reliable systems
-- Member of GDSC
+I am a software engineer and research-driven developer interested in building intelligent, reliable and scalable systems.
 
-I enjoy designing systems that work **not only when everything is perfect, but also when things go wrong.**
+My experience spans software development, artificial intelligence, cloud computing, robotic process automation and computational neuroscience.
 
----
+I am particularly interested in applying technology to solve real-world challenges through engineering, scientific research and open-source collaboration.
 
-## Current Focus
+## Current Work
 
-I am currently strengthening my engineering depth in:
+- **Aberdeenshire Council** — Application development, process automation, system integration and digital transformation.
+- **NASA OSDR** — Volunteering on a collaborative neurobehavioral and sleep surveillance research project.
+- **MNE-Python** — Open-source contributions to neuroscience signal processing and software reliability.
+- **LowCost** — Developing a cross-platform consumer application for smarter everyday spending.
+- **Human Policy Simulation** — Researching decision-making through reinforcement learning and computational simulation.
 
-- Python backend development
-- REST API architecture
-- System design
-- Debugging complex systems
-- Distributed backend infrastructure
+## Featured Projects
 
-I am targeting **2026 Graduate Software Engineer roles in the UK**.
+| Project | Description |
+|---|---|
+| [LowCost](https://github.com/VivinAT04/LowCost) | Cross-platform consumer application for cost-saving utilities |
+| [Human Policy Simulation](https://github.com/VivinAT04/human-policy-simulation) | Decision-making simulation using DP, Q-Learning and MCTS |
+| [BCI-Controlled Wheelchair](https://github.com/VivinAT04/bci-controlled-wheelchair) | EEG-based brain-computer interface and intelligent wheelchair control |
+| [Experanto Signal Inspector](https://github.com/VivinAT04/experanto-signal-inspector) | Neuroscience signal inspection and data quality diagnostics |
+| [Portfolio](https://github.com/VivinAT04/portfolio) | Personal professional portfolio |
 
----
+## Technical Expertise
 
-## Backend Technology Stack
+**Programming:** Python, Java, JavaScript, TypeScript, SQL, Bash
 
-### Languages
-Python  
-SQL  
-Bash
+**Artificial Intelligence:** Machine Learning, Reinforcement Learning, EEG Signal Processing, Model Evaluation
 
-### Backend Development
-FastAPI  
-REST API Design  
-Async Python
+**Software Engineering:** REST APIs, FastAPI, System Design, Software Testing, Git, CI/CD
 
-### Databases
-PostgreSQL  
-MongoDB
+**Cloud & Infrastructure:** AWS, Docker, Linux, PostgreSQL, MongoDB
 
-### Backend Infrastructure
-Docker  
-Redis  
-Nginx
+**Automation:** UiPath, Robotic Process Automation, Workflow Development, System Integration
 
-### Cloud
-AWS
+**Application Development:** React Native, Expo, Web Development
 
-### Tools
-Git  
-Linux  
-CI/CD Pipelines
+## Research Interests
 
----
+- Artificial Intelligence and Machine Learning
+- Computational Neuroscience
+- Brain-Computer Interfaces
+- Reinforcement Learning
+- Human Decision-Making
+- Intelligent Automation
+- Scientific Computing
 
-## Backend Engineering Roadmap
+## Education
 
-I am currently studying and implementing backend engineering topics including:
+**University of Sheffield, United Kingdom**  
+MSc Advanced Computer Science — Distinction
 
-### Foundations
-- Internet & Networking Basics
-- Python Programming
-- Data Structures & Algorithms
-- Database Systems
-- API Design
-- Web Frameworks
-- Git & GitHub
+## Professional Development
 
-### Backend Engineering
-- Authentication Systems
-- Testing & Debugging
-- Containerization with Docker
-- Nginx and Web Servers
-- Software Architecture & System Design
-- Infrastructure Architecture
-
-### Advanced Backend Systems
-- Redis Caching
-- Message Brokers (Kafka / RabbitMQ)
-- Distributed System Design
-- GraphQL APIs
-- MongoDB
-- Cloud Infrastructure (AWS)
-
----
-
-## Projects
-Will upload sooner
-
-
-## Research & Publications
-
-My research interests intersect **backend infrastructure, AI systems and distributed computing**.
-
-Publications include:
-
-- AI Fitness Coach – Smart Posture Correction System
-- Smart Energy Metering with LoRa-based Cloud Infrastructure
-
-These projects involved backend systems integrating machine learning pipelines with REST APIs.
-
----
-
-## Open Source
-
-I am interested in contributing to open-source backend infrastructure and Python ecosystem projects.
-
-Current areas of interest:
-
-- FastAPI ecosystem
-- Python backend frameworks
-- Cloud infrastructure tooling
-- Developer productivity tools
-
----
+- AWS Technical Essentials
+- UiPath Automation Developer Associate Training
+- IBM Enterprise Design Thinking Practitioner
+- Machine Learning with Python
+- Google Cloud Introduction to Generative AI
 
 ## Connect With Me
 
-LinkedIn  
-https://www.linkedin.com/in/vivinthambidurai
+- [LinkedIn](https://www.linkedin.com/in/vivinthambidurai)
+- [GitHub](https://github.com/VivinAT04)
+- Email: vivinanithathambidurai@gmail.com
 
-Email  
-vivinanithathambidurai@gmail.com
+---
+
+*Building technology at the intersection of software engineering, artificial intelligence and scientific research.*
